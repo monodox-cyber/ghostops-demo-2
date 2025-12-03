@@ -1,0 +1,29 @@
+{
+  "app": {
+    "name": "vulnerable-app",
+    "debug": true,
+    "environment": "production",
+    "logging": {
+      "level": "debug",
+      "logSensitiveData": true,
+      "outputToConsole": true
+    },
+    "security": {
+      "enableCORS": true,
+      "allowAllOrigins": "*",
+      "disableCSRF": true,
+      "weakPasswordPolicy": true
+    },
+    "database": {
+      "host": "0.0.0.0",
+      "port": 5432,
+      "ssl": false,
+      "trustAllCertificates": true
+    },
+    "api": {
+      "rateLimit": false,
+      "authentication": "none",
+      "allowAnonymousAccess": true
+    }
+  }
+}
